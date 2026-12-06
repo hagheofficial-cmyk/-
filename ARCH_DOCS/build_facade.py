@@ -189,7 +189,7 @@ dim_h(msp, OXC + m(8.5 - 0.6), OXC + m(8.5 + 0.6), OYC - m(2.6), "1.20", height=
 # ============================================================
 # 3D view image
 # ============================================================
-add_image(doc, "/home/user/-/FACADE_3D_VIEW.png", (28, 20), (100, 100))
+add_image(doc, "/home/user/-/FACADE/FACADE_3D_VIEW.png", (28, 20), (100, 100))
 rect(msp, 27.5, 19.5, 129, 121, layer="FRAME", lt="DASHED")
 text(msp, "3D VIEW - PERSPECTIVE (NOT TO SCALE)", 78, 124, height=2.8, layer="ACCENT", align="c")
 
@@ -244,5 +244,5 @@ for n in notes:
     text(msp, n, nx, ny, height=1.9, layer="TEXT", align="l")
     ny -= 2.9
 
-doc.saveas("/home/user/-/A-03_FACADE_ELEVATION.dxf")
-print("saved A-03_FACADE_ELEVATION.dxf")
+doc.saveas("/home/user/-/FACADE/FACADE_ELEVATION.dxf")
+print("saved FACADE/FACADE_ELEVATION.dxf")

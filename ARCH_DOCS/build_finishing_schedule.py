@@ -169,5 +169,5 @@ for n in notes:
     text(msp, n, nx0, ly, height=1.95, layer="TEXT", align="l")
     ly -= 3.0
 
-doc.saveas("/home/user/-/A-01_FINISHING_SCHEDULE.dxf")
-print("saved A-01_FINISHING_SCHEDULE.dxf, rows:", len(rooms))
+doc.saveas("/home/user/-/FINISHING_SCHEDULE/FINISHING_SCHEDULE.dxf")
+print("saved FINISHING_SCHEDULE/FINISHING_SCHEDULE.dxf, rows:", len(rooms))

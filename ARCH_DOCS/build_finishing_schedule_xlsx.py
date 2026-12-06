@@ -1,4 +1,5 @@
 """Build FINISHING_SCHEDULE.xlsx - finishing schedule as a table (no DXF)."""
+import os
 from openpyxl import Workbook
 from openpyxl.styles import Font, Alignment, PatternFill, Border, Side
 from openpyxl.utils import get_column_letter
@@ -128,5 +129,7 @@ for j, n in enumerate(notes):
     cell.alignment = Alignment(horizontal="left", vertical="center", wrap_text=True)
 
 ws.freeze_panes = "A6"
-wb.save("/home/user/-/FINISHING_SCHEDULE.xlsx")
-print("saved FINISHING_SCHEDULE.xlsx, rows:", len(rooms))
+out = "/home/user/-/FINISHING_SCHEDULE/FINISHING_SCHEDULE.xlsx"
+os.makedirs(os.path.dirname(out), exist_ok=True)
+wb.save(out)
+print("saved FINISHING_SCHEDULE/FINISHING_SCHEDULE.xlsx, rows:", len(rooms))

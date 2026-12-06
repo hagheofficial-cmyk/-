@@ -182,5 +182,5 @@ text(msp, "BASEMENT PARKING (INFO)", lx + 11, ly, height=2.2, layer="TEXT", alig
 ly -= 12
 text(msp, "SCALE 1:150", lx, ly, height=2.6, layer="ACCENT", align="l")
 
-doc.saveas("/home/user/-/A-02_FOUNDATION_PLAN.dxf")
-print("saved A-02_FOUNDATION_PLAN.dxf")
+doc.saveas("/home/user/-/FOUNDATION_PLAN/FOUNDATION_PLAN.dxf")
+print("saved FOUNDATION_PLAN/FOUNDATION_PLAN.dxf")

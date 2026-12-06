@@ -489,7 +489,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461379.7388657406
+2461381.8358796295
   9
 $TDUCREATE
  40
@@ -497,7 +497,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461379.7388657406
+2461381.8358796295
   9
 $TDUUPDATE
  40
@@ -929,11 +929,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{F5E25B96-53C1-46E6-AA6C-CA6D83D28A5D}
+{7C4BC901-F3EC-438C-8655-FC69EC8E22A5}
   9
 $VERSIONGUID
   2
-{ACB20E79-3837-41F2-A39E-2AF6DEFDA2D1}
+{BF4C77E6-FE72-4132-AEC0-A6DA61EC7614}
   9
 $EXTNAMES
 290
@@ -1323,9 +1323,9 @@ ISM
   0
 CLASS
   1
-LAYOUT
+ACDBPLACEHOLDER
   2
-AcDbLayout
+AcDbPlaceHolder
   3
 ObjectDBX Classes
  90
@@ -1339,9 +1339,9 @@ ObjectDBX Classes
   0
 CLASS
   1
-ACDBPLACEHOLDER
+LAYOUT
   2
-AcDbPlaceHolder
+AcDbLayout
   3
 ObjectDBX Classes
  90
@@ -6581,7 +6581,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -7115,7 +7115,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -7649,7 +7649,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -8183,7 +8183,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -8717,7 +8717,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -9251,7 +9251,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -9785,7 +9785,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -10319,7 +10319,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -10853,7 +10853,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -11387,7 +11387,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -11921,7 +11921,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -12455,7 +12455,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -12989,7 +12989,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -13523,7 +13523,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -14057,7 +14057,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -14591,7 +14591,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -15125,7 +15125,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -15659,7 +15659,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -16193,7 +16193,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -16727,7 +16727,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -17261,7 +17261,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -17795,7 +17795,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -18329,7 +18329,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -18863,7 +18863,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -19397,7 +19397,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -19931,7 +19931,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -20465,7 +20465,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -20999,7 +20999,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -21533,7 +21533,7 @@ AcDbEntity
   8
 HATCH
  62
-7
+240
 100
 AcDbHatch
  10
@@ -23807,7 +23807,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-04T17:43:58.031499+00:00
+1.4.5 @ 2026-12-06T20:03:40.599486+00:00
   0
 VISUALSTYLE
   5
@@ -24519,7 +24519,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-04T17:43:58.051545+00:00
+1.4.5 @ 2026-12-06T20:03:40.627191+00:00
   0
 ENDSEC
   0
